@@ -1,9 +1,9 @@
 cask "chromiq" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "4.3.88"
-  sha256 arm:   "dbcb6d72f6f8873c186e1c955597ba0fdb345661f7b839854db9b96af798ff41",
-         intel: "70333386e8ce2e2e700dca4b820dae7da7c06fdee40cd6a89589efdb8e1c2c23"
+  version "4.3.89"
+  sha256 arm:   "c24a0e91f09b0d03c4f174bc9b0c24a72aee579a1af0eb1701b55d6c6035d834",
+         intel: "ad31b6ae8c0533075ee4ad255f4391477c602bd126331c8ae1457806b71b71d4"
 
   url "https://github.com/itsab1989/ChromIQ/releases/download/v#{version}/ChromIQ-macOS-#{arch}_v#{version}_homebrew.dmg"
   name "ChromIQ"
